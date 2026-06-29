@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitNova helps you train smarter with expert coaching, adaptive plans, and a community that keeps you moving.">
+  <title>FitNova - Stronger Every Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="FitNova home">
+        <span class="brand-mark"><i data-lucide="activity"></i></span>
+        FIT<span>NOVA</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#programs">Programs</a>
+        <a href="#why-us">Why us</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#pricing">Membership</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="text-link desktop-only auth-link" type="button" data-auth-open>Log in</button>
+        <a class="button button-small button-dark" href="#pricing">Join now <i data-lucide="arrow-up-right"></i></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <a href="#programs">Programs</a>
+      <a href="#why-us">Why us</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#pricing">Membership</a>
+      <button type="button" data-auth-open>Log in</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-dark">
+      <div class="hero-noise"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow eyebrow-light"><span></span> Your strongest chapter starts here</div>
+          <h1>BUILD A BODY<br>THAT <em>KEEPS UP.</em></h1>
+          <p class="hero-lead">Training that adapts to your life, expert coaches who know your name, and a community that makes showing up the easy part.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#pricing">Start your journey <i data-lucide="arrow-right"></i></a>
+            <button class="play-button" type="button" data-video-open>
+              <span><i data-lucide="play"></i></span> See how it works
+            </button>
+          </div>
+          <div class="member-proof">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=96&q=80" alt="">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=96&q=80" alt="">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=96&q=80" alt="">
+              <span>+12k</span>
+            </div>
+            <div>
+              <div class="stars">★★★★★</div>
+              <p>Loved by 12,000+ members</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-image"></div>
+          <div class="metric-card metric-top">
+            <span class="metric-icon"><i data-lucide="flame"></i></span>
+            <div><strong>642</strong><small>kcal burned</small></div>
+            <span class="metric-up">+18%</span>
+          </div>
+          <div class="metric-card metric-bottom">
+            <div class="week-ring"><span>5</span><small>days</small></div>
+            <div><strong>Weekly streak</strong><small>Personal best!</small></div>
+          </div>
+          <div class="hero-badge">
+            <i data-lucide="zap"></i>
+            <span>Train<br><strong>smarter</strong></span>
+          </div>
+        </div>
+      </div>
+      <div class="container stat-strip">
+        <div><strong data-count="12">0</strong><span>K+</span><small>Active members</small></div>
+        <div><strong data-count="48">0</strong><span></span><small>Expert coaches</small></div>
+        <div><strong data-count="96">0</strong><span>%</span><small>Reach their goal</small></div>
+        <div><strong data-count="4.9">0</strong><span>/5</span><small>Member rating</small></div>
+      </div>
+    </section>
+
+    <section class="programs section-pad" id="programs">
+      <div class="container">
+        <div class="section-heading split-heading reveal">
+          <div>
+            <div class="eyebrow"><span></span> Built around your goals</div>
+            <h2>FIND YOUR<br><em>WAY TO MOVE.</em></h2>
+          </div>
+          <div class="heading-side">
+            <p>Whether you are starting fresh or chasing a new personal best, there is a plan designed to meet you exactly where you are.</p>
+            <div class="program-filters" role="tablist" aria-label="Filter programs">
+              <button class="filter active" data-filter="all">All</button>
+              <button class="filter" data-filter="strength">Strength</button>
+              <button class="filter" data-filter="cardio">Cardio</button>
+              <button class="filter" data-filter="mind">Mobility</button>
+            </div>
+          </div>
+        </div>
+        <div class="program-grid">
+          <article class="program-card large reveal" data-category="strength">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=85" alt="Man training with dumbbells">
+            <div class="card-shade"></div>
+            <div class="program-top"><span>01</span><span>Most popular</span></div>
+            <div class="program-content">
+              <div>
+                <span class="program-tag">Strength</span>
+                <h3>Power Build</h3>
+                <p>Build functional strength and confidence with progressive training.</p>
+              </div>
+            <a class="circle-button" href="#pricing" aria-label="Explore Power Build"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+          <article class="program-card reveal" data-category="cardio">
+            <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85" alt="Woman running outdoors">
+            <div class="card-shade"></div>
+            <div class="program-top"><span>02</span><span>High energy</span></div>
+            <div class="program-content">
+              <div>
+                <span class="program-tag">Cardio</span>
+                <h3>Endurance Lab</h3>
+                <p>Go farther, recover faster, and make every mile count.</p>
+              </div>
+              <a class="circle-button" href="#pricing" aria-label="Explore Endurance Lab"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+          <article class="program-card reveal" data-category="mind">
+            <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=900&q=85" alt="Woman stretching">
+            <div class="card-shade"></div>
+            <div class="program-top"><span>03</span><span>Restore</span></div>
+            <div class="program-content">
+              <div>
+                <span class="program-tag">Mobility</span>
+                <h3>Move Better</h3>
+                <p>Improve mobility, reduce tension, and own your movement.</p>
+              </div>
+              <a class="circle-button" href="#pricing" aria-label="Explore Move Better"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="why-us">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <img src="https://images.unsplash.com/photo-1584863231364-2edc166de576?auto=format&fit=crop&w=1200&q=85" alt="Coach helping an athlete train">
+          <div class="experience-card"><strong>9</strong><span>years of<br>stronger lives</span></div>
+          <div class="scribble">Your pace.<br>Your progress.</div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="eyebrow"><span></span> About FitNova</div>
+          <h2>NOT JUST A GYM.<br><em>YOUR SYSTEM FOR<br>PROGRESS.</em></h2>
+          <p class="big-copy">We combine smart programming, human coaching, and real accountability so your fitness plan works beyond the first burst of motivation.</p>
+          <div class="benefit-list">
+            <div class="benefit">
+              <span><i data-lucide="scan-heart"></i></span>
+              <div><h4>Plans that adapt</h4><p>Adaptive plans that evolve with your performance data and schedule.</p></div>
+            </div>
+            <div class="benefit">
+              <span><i data-lucide="users"></i></span>
+              <div><h4>Coaching that cares</h4><p>Real experts who understand your goals, history, and wins.</p></div>
+            </div>
+            <div class="benefit">
+              <span><i data-lucide="salad"></i></span>
+              <div><h4>Whole-person health</h4><p>Training, recovery, and guidance from a registered dietitian.</p></div>
+            </div>
+          </div>
+          <a class="button button-dark" href="#coaches">Meet your team <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section-dark section-pad">
+      <div class="container">
+        <div class="section-heading center-heading reveal">
+          <div class="eyebrow eyebrow-light"><span></span> Simple by design</div>
+          <h2>YOUR NEXT LEVEL<br><em>IN THREE STEPS.</em></h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <div class="process-number">01</div>
+            <div class="process-icon"><i data-lucide="clipboard-check"></i></div>
+            <h3>Tell us about you</h3>
+            <p>Complete a quick assessment so we understand your goals, schedule, and starting point.</p>
+          </article>
+          <article class="process-card featured reveal">
+            <div class="process-number">02</div>
+            <div class="process-icon"><i data-lucide="sparkles"></i></div>
+            <h3>Get your game plan</h3>
+            <p>Your coach builds a focused plan that fits your life and adjusts as you improve.</p>
+          </article>
+          <article class="process-card reveal">
+            <div class="process-number">03</div>
+            <div class="process-icon"><i data-lucide="trophy"></i></div>
+            <h3>Show up and grow</h3>
+            <p>Train with support, track every win, and keep building momentum week after week.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section section-pad">
+      <div class="container calculator-wrap reveal">
+        <div class="calculator-copy">
+          <div class="eyebrow"><span></span> Know your starting point</div>
+          <h2>CHECK YOUR<br><em>BMI IN SECONDS.</em></h2>
+          <p>A simple number is not the whole story, but it is a useful place to start. Enter your details for an instant estimate.</p>
+          <div class="bmi-scale">
+            <div><span>Under</span><small>&lt; 18.5</small></div>
+            <div><span>Healthy</span><small>18.5 - 24.9</small></div>
+            <div><span>Over</span><small>25 - 29.9</small></div>
+            <div><span>High</span><small>30+</small></div>
+          </div>
+        </div>
+        <form class="bmi-form" id="bmi-form">
+          <label>Height <span>cm</span><input id="height" type="number" min="100" max="250" placeholder="175" required></label>
+          <label>Weight <span>kg</span><input id="weight" type="number" min="30" max="300" placeholder="72" required></label>
+          <button class="button button-lime" type="submit">Calculate BMI <i data-lucide="arrow-right"></i></button>
+          <div class="bmi-result" id="bmi-result" aria-live="polite">
+            <span>Your result</span>
+            <strong>--</strong>
+            <p>Enter your details to calculate.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="coaches section-pad" id="coaches">
+      <div class="container">
+        <div class="section-heading split-heading reveal">
+          <div>
+            <div class="eyebrow"><span></span> Expertise with heart</div>
+            <h2>COACHES WHO<br><em>SHOW UP FOR YOU.</em></h2>
+          </div>
+          <div class="heading-side">
+            <p>Qualified specialists, genuine people, and a shared mission to help you build strength that lasts.</p>
+            <a class="text-arrow" href="#contact">Meet the whole team <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="coach-grid">
+          <article class="coach-card reveal">
+            <div class="coach-photo"><img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=85" alt="Coach Marcus Lee"><span>Strength</span></div>
+            <div class="coach-info"><div><h3>Marcus Lee</h3><p>Performance Coach</p></div><a href="#contact" aria-label="Book Marcus"><i data-lucide="plus"></i></a></div>
+          </article>
+          <article class="coach-card reveal">
+            <div class="coach-photo"><img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=85" alt="Coach Alina Shah"><span>Mobility</span></div>
+            <div class="coach-info"><div><h3>Alina Shah</h3><p>Mobility Specialist</p></div><a href="#contact" aria-label="Book Alina"><i data-lucide="plus"></i></a></div>
+          </article>
+          <article class="coach-card reveal">
+            <div class="coach-photo"><img src="https://images.unsplash.com/photo-1533681904393-9ab6eee7e408?auto=format&fit=crop&w=800&q=85" alt="Coach Jordan Price"><span>Conditioning</span></div>
+            <div class="coach-info"><div><h3>Jordan Price</h3><p>Endurance Coach</p></div><a href="#contact" aria-label="Book Jordan"><i data-lucide="plus"></i></a></div>
+          </article>
+          <article class="coach-card reveal">
+            <div class="coach-photo"><img src="https://images.unsplash.com/photo-1609899464726-209befaac5bc?auto=format&fit=crop&w=800&q=85" alt="Coach Maya Woods"><span>Nutrition</span></div>
+            <div class="coach-info"><div><h3>Maya Woods</h3><p>Registered Dietitian</p></div><a href="#contact" aria-label="Book Maya"><i data-lucide="plus"></i></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial-section section-dark section-pad">
+      <div class="container testimonial-wrap">
+        <div class="testimonial-intro reveal">
+          <div class="eyebrow eyebrow-light"><span></span> Real work. Real wins.</div>
+          <h2>THEY STARTED<br>WITH A <em>YES.</em></h2>
+          <p>Every result looks different. What they share is a plan that finally felt possible.</p>
+          <div class="slider-controls">
+            <button type="button" data-slide="prev" aria-label="Previous story"><i data-lucide="arrow-left"></i></button>
+            <button type="button" data-slide="next" aria-label="Next story"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="testimonial-slider reveal">
+          <article class="testimonial active">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <blockquote>I joined wanting to feel less tired. Six months later, I am stronger than I was in my twenties and actually look forward to training.</blockquote>
+            <div class="testimonial-person">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=85" alt="Rachel Kim">
+              <div><strong>Rachel Kim</strong><span>Member for 8 months</span></div>
+              <b>-14 kg</b>
+            </div>
+          </article>
+          <article class="testimonial">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <blockquote>The plan fits around my work and my coach keeps me honest without making fitness feel like punishment. That changed everything.</blockquote>
+            <div class="testimonial-person">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=85" alt="Dev Patel">
+              <div><strong>Dev Patel</strong><span>Member for 1 year</span></div>
+              <b>2x stronger</b>
+            </div>
+          </article>
+          <article class="testimonial">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <blockquote>I stopped chasing quick fixes. Now I move without pain, sleep better, and know exactly what to do every time I walk into the gym.</blockquote>
+            <div class="testimonial-person">
+              <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?auto=format&fit=crop&w=120&q=85" alt="Sofia Martinez">
+              <div><strong>Sofia Martinez</strong><span>Member for 5 months</span></div>
+              <b>0 pain days</b>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section-pad" id="pricing">
+      <div class="container">
+        <div class="section-heading center-heading reveal">
+          <div class="eyebrow"><span></span> Invest in your strongest self</div>
+          <h2>ONE MEMBERSHIP.<br><em>EVERYTHING YOU NEED.</em></h2>
+          <div class="billing-toggle"><button class="active" data-billing="monthly">Monthly</button><button data-billing="yearly">Yearly <span>Save 20%</span></button></div>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div class="price-top"><span class="plan-icon"><i data-lucide="footprints"></i></span><span class="plan-label">For self-starters</span></div>
+            <h3>Essential</h3>
+            <p>Structured training and community support to build a strong routine.</p>
+            <div class="price"><sup>₹</sup><strong data-monthly="999" data-yearly="799">999</strong><span>/ month</span></div>
+            <button class="button button-outline checkout-button" type="button" data-plan="essential">Start essential <i data-lucide="arrow-right"></i></button>
+            <ul>
+              <li><i data-lucide="check"></i> Full gym access</li>
+              <li><i data-lucide="check"></i> 40+ weekly group classes</li>
+              <li><i data-lucide="check"></i> FitNova training app</li>
+              <li><i data-lucide="check"></i> Monthly progress check</li>
+            </ul>
+          </article>
+          <article class="price-card featured reveal">
+            <div class="popular-label">Most popular</div>
+            <div class="price-top"><span class="plan-icon"><i data-lucide="zap"></i></span><span class="plan-label">For focused progress</span></div>
+            <h3>Momentum</h3>
+            <p>A personalized plan with ongoing coaching and real accountability.</p>
+            <div class="price"><sup>₹</sup><strong data-monthly="1999" data-yearly="1599">1999</strong><span>/ month</span></div>
+            <button class="button button-lime checkout-button" type="button" data-plan="momentum">Build momentum <i data-lucide="arrow-right"></i></button>
+            <ul>
+              <li><i data-lucide="check"></i> Everything in Essential</li>
+              <li><i data-lucide="check"></i> Personalized training plan</li>
+              <li><i data-lucide="check"></i> Biweekly coach check-ins</li>
+              <li><i data-lucide="check"></i> Nutrition starter plan</li>
+              <li><i data-lucide="check"></i> Recovery suite access</li>
+            </ul>
+          </article>
+          <article class="price-card reveal">
+            <div class="price-top"><span class="plan-icon"><i data-lucide="crown"></i></span><span class="plan-label">For your biggest goals</span></div>
+            <h3>Limitless</h3>
+            <p>High-touch coaching and full support built around your performance.</p>
+            <div class="price"><sup>₹</sup><strong data-monthly="3999" data-yearly="3199">3999</strong><span>/ month</span></div>
+            <button class="button button-outline checkout-button" type="button" data-plan="limitless">Go limitless <i data-lucide="arrow-right"></i></button>
+            <ul>
+              <li><i data-lucide="check"></i> Everything in Momentum</li>
+              <li><i data-lucide="check"></i> Weekly 1:1 coaching</li>
+              <li><i data-lucide="check"></i> Dietitian consultations</li>
+              <li><i data-lucide="check"></i> Priority class booking</li>
+              <li><i data-lucide="check"></i> Guest passes every month</li>
+            </ul>
+          </article>
+        </div>
+        <p class="pricing-note">Yearly pricing is shown per month and billed annually. Payments are securely processed by Razorpay.</p>
+      </div>
+    </section>
+
+    <section class="faq section-pad">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal">
+          <div class="eyebrow"><span></span> Questions, answered</div>
+          <h2>THE THINGS<br><em>PEOPLE ASK.</em></h2>
+          <p>Still wondering about something? Our team is ready to help.</p>
+          <a class="text-arrow" href="#contact">Talk to a real person <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="accordion reveal">
+          <article class="faq-item active">
+            <button type="button"><span>Do I need to be fit before I join?</span><i data-lucide="plus"></i></button>
+            <div class="faq-answer"><p>Not at all. FitNova is built for every starting point. Your initial assessment helps us recommend a plan that feels challenging, safe, and achievable for you.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button"><span>Can I try FitNova before buying a membership?</span><i data-lucide="plus"></i></button>
+            <div class="faq-answer"><p>Yes. Submit the free-week request form and our team will arrange your complimentary introduction. Paid memberships begin when payment is completed.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button"><span>What happens in my first session?</span><i data-lucide="plus"></i></button>
+            <div class="faq-answer"><p>We will learn about your goals, walk you through the space, complete a simple movement assessment, and set up your first week.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button"><span>Can I pause or cancel my membership?</span><i data-lucide="plus"></i></button>
+            <div class="faq-answer"><p>Absolutely. There are no long-term contracts, and you can pause or cancel from your account with no awkward phone call required.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button"><span>Are nutrition plans included?</span><i data-lucide="plus"></i></button>
+            <div class="faq-answer"><p>Momentum includes a nutrition starter plan, while Limitless includes ongoing consultations with our registered dietitian.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="container cta-wrap reveal">
+        <div class="cta-copy">
+          <div class="eyebrow"><span></span> Your move</div>
+          <h2>START STRONG.<br><em>STAY STRONG.</em></h2>
+          <p>Join the people who stopped waiting for the perfect moment and built one instead.</p>
+        </div>
+        <form class="lead-form" id="lead-form">
+          <div class="form-row">
+            <label><span>Your name</span><input type="text" name="name" placeholder="Alex Morgan" required></label>
+            <label><span>Email address</span><input type="email" name="email" placeholder="alex@example.com" required></label>
+          </div>
+          <label><span>What is your main goal?</span>
+            <select name="goal" required>
+              <option value="">Choose a goal</option>
+              <option>Build strength</option>
+              <option>Improve fitness</option>
+              <option>Move without pain</option>
+              <option>Build healthier habits</option>
+            </select>
+          </label>
+          <button class="button button-dark" type="submit">Claim your free week <i data-lucide="arrow-right"></i></button>
+          <small>No spam. Just a friendly hello from our team.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#home"><span class="brand-mark"><i data-lucide="activity"></i></span>FIT<span>NOVA</span></a>
+        <p>Training, coaching, and community for a stronger life.</p>
+      </div>
+      <div class="footer-links"><h4>Explore</h4><a href="#programs">Programs</a><a href="#why-us">Why FitNova</a><a href="#coaches">Our coaches</a><a href="#pricing">Membership</a></div>
+      <div class="footer-links"><h4>Visit us</h4><p>128 Market Street<br>Austin, TX 78701</p><p>Mon-Fri 5am-10pm<br>Sat-Sun 7am-8pm</p></div>
+      <div class="footer-links"><h4>Contact</h4><a href="mailto:hello@fitnova.com">hello@fitnova.com</a><a href="tel:+15125550188">+1 (512) 555-0188</a><p>Questions welcome.<br>Humans answer.</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 FitNova. Built for progress.</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/accessibility.html">Accessibility</a></div></div>
+  </footer>
+
+  <div class="video-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-video-close></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-label="How FitNova works">
+      <button type="button" class="modal-close" data-video-close aria-label="Close video"><i data-lucide="x"></i></button>
+      <div class="video-placeholder">
+        <i data-lucide="play"></i>
+        <h3>Your strongest chapter starts here.</h3>
+        <p>Tell us your goals. Meet your coach. Follow a plan that evolves with you.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-modal" id="auth-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-app-close></div>
+    <div class="app-modal-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button type="button" class="modal-close" data-app-close aria-label="Close"><i data-lucide="x"></i></button>
+      <div class="app-modal-brand"><span class="brand-mark"><i data-lucide="activity"></i></span> FIT<span>NOVA</span></div>
+      <div class="auth-tabs">
+        <button class="active" type="button" data-auth-tab="login">Log in</button>
+        <button type="button" data-auth-tab="register">Create account</button>
+      </div>
+      <form class="account-form active" id="login-form" data-auth-form="login">
+        <div>
+          <span class="form-kicker">Welcome back</span>
+          <h3 id="auth-title">Keep your momentum.</h3>
+          <p>Log in to manage your FitNova membership.</p>
+        </div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></label>
+        <p class="form-error" aria-live="polite"></p>
+        <button class="button button-lime" type="submit">Log in <i data-lucide="arrow-right"></i></button>
+        <button class="form-text-button" type="button" data-auth-tab="forgot">Forgot password?</button>
+      </form>
+      <form class="account-form" id="register-form" data-auth-form="register">
+        <div>
+          <span class="form-kicker">Start strong</span>
+          <h3>Create your account.</h3>
+          <p>Save your plan, checkout, and manage membership details.</p>
+        </div>
+        <label>Full name<input type="text" name="name" autocomplete="name" minlength="2" required placeholder="Alex Morgan"></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" name="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></label>
+        <p class="form-error" aria-live="polite"></p>
+        <button class="button button-lime" type="submit">Create account <i data-lucide="arrow-right"></i></button>
+      </form>
+      <form class="account-form" id="forgot-form" data-auth-form="forgot">
+        <div>
+          <span class="form-kicker">Account recovery</span>
+          <h3>Reset your password.</h3>
+          <p>We will send a secure reset link if the email belongs to an account.</p>
+        </div>
+        <label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <p class="form-error" aria-live="polite"></p>
+        <button class="button button-lime" type="submit">Send reset link <i data-lucide="arrow-right"></i></button>
+        <div class="local-email-panel hidden" data-local-reset>
+          <strong>Email delivery is not configured</strong>
+          <p>For local testing, open the secure reset link below. This link expires in one hour.</p>
+          <button class="button button-outline" type="button" data-local-reset-link>Open reset link</button>
+        </div>
+        <button class="form-text-button" type="button" data-auth-tab="login">Back to login</button>
+      </form>
+      <form class="account-form" id="reset-form" data-auth-form="reset">
+        <div>
+          <span class="form-kicker">Choose a new password</span>
+          <h3>Make it strong.</h3>
+          <p>Your new password must contain at least eight characters.</p>
+        </div>
+        <input type="hidden" name="token">
+        <label>New password<input type="password" name="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></label>
+        <p class="form-error" aria-live="polite"></p>
+        <button class="button button-lime" type="submit">Update password <i data-lucide="arrow-right"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="app-modal" id="account-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-app-close></div>
+    <div class="app-modal-card account-card" role="dialog" aria-modal="true" aria-labelledby="account-title">
+      <button type="button" class="modal-close" data-app-close aria-label="Close"><i data-lucide="x"></i></button>
+      <span class="form-kicker">Member dashboard</span>
+      <h3 id="account-title">Hey, <span data-member-name>member</span>.</h3>
+      <p class="account-email" data-member-email></p>
+      <div class="verification-panel" data-verification-panel>
+        <span data-verification-text>Email verification pending</span>
+        <button type="button" data-resend-verification>Send verification email</button>
+      </div>
+      <div class="membership-panel">
+        <span>Current membership</span>
+        <strong data-membership-plan>No active plan</strong>
+        <p data-membership-status>Choose a membership to begin your strongest chapter.</p>
+      </div>
+      <a class="button button-lime" href="#pricing" data-app-close>View memberships <i data-lucide="arrow-right"></i></a>
+      <button class="button button-outline cancel-membership hidden" type="button">Cancel membership</button>
+      <a class="button button-outline admin-link hidden" href="/admin.html">Open admin dashboard</a>
+      <button class="account-logout" type="button">Log out</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"><i data-lucide="check-circle"></i><span>Thanks! We will be in touch shortly.</span></div>
+</body>
+</html>

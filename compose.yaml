@@ -1,0 +1,15 @@
+services:
+  fitnova:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env.production
+    ports:
+      - "4173:4173"
+    volumes:
+      - fitnova-data:/app/data
+      - fitnova-backups:/app/backups
+
+volumes:
+  fitnova-data:
+  fitnova-backups:

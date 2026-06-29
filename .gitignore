@@ -1,0 +1,7 @@
+.env
+.env.production
+data/
+backups/
+node_modules/
+*.log
+*.zip

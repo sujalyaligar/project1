@@ -1,0 +1,18 @@
+{
+  "name": "fitnova-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FitNova full-stack fitness membership website",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check script.js && node --check admin.js && node --check backup.cjs && node --check db-check.cjs && node --check site-check.cjs && node --check test.cjs",
+    "backup": "node backup.cjs",
+    "test": "node test.cjs",
+    "db:check": "node db-check.cjs",
+    "site:check": "node site-check.cjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

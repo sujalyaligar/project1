@@ -1,0 +1,6 @@
+.env
+.env.production
+data
+backups
+.git
+*.log
